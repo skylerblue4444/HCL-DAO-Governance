@@ -1,0 +1,1 @@
+# HCL-DAO-Governance\n\n## Overview\nEnterprise-grade dao governance implementation in HCL.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/HCL-DAO-Governance.git\ncd HCL-DAO-Governance\n# Build instructions depend on the language\n```\n

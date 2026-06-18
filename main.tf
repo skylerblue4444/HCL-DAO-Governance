@@ -1,0 +1,1 @@
+# Infrastructure for HCL-DAO-Governance\n\nresource "aws_vpc" "main" {\n  cidr_block = "10.0.0.0/16"\n  tags = {\n    Name = "HCL-DAO-Governance-vpc"\n  }\n}\n
